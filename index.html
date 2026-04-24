@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Conversion Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-div">
+
+        <h2>Unit Conversion Tool</h2>
+        <div class="converter-container">
+            <select id="conversionType">
+                <option value="feetToInche">Feet to Inches</option>
+                <option value="incheToFeet">Inches to Feet</option>
+                <option value="inchToCm">Inches to Centemeters</option>
+                <option value="cmToInch">Centemeters to Inches</option>
+                <option value="kilToMet">Kilometers to Meters</option>
+                <option value="metToKil">Meters to Kilometers</option>
+                <option value="milToKil">Miles to Kilometers</option>
+                <option value="kilToMil">Kilometers to Miles</option>
+                <option value="poundsToKil">Pounds to Kilograms</option>
+                <option value="kilogramsToPounds">Kilograms to Pounds</option>
+                <option value="celToFahr">Celsius to Fahrenheit</option>
+                <option value="fahrToCel">Fahrenheit to Celsius</option>
+            </select>
+            <input type="number" id="inputValue" placeholder="Enter value" min="0">
+            <button onclick="convertUnit()">Convert</button>
+            <p class="result" id="result"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
